@@ -1,0 +1,36 @@
+# 🐍 Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🔧 Virtual environment (uv uses this)
+.venv/
+venv/
+env/
+
+# 🔐 Environment variables
+.env
+.env.*
+
+# 📦 Build files
+build/
+dist/
+*.egg-info/
+
+# 🧪 Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 🧠 IDE files
+.vscode/
+.idea/
+
+# 🧾 OS files
+.DS_Store
+Thumbs.db
+
+# 🧹 Misc
+*.log
+tmp/
+temp/
